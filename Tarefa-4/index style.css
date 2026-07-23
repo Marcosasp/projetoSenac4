@@ -1,0 +1,114 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #2c3e50;
+    background-color: #f8f9fa;
+    line-height: 1.6;
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+
+h1 {
+    font-size: 2.5rem;
+    color: #1a365d;
+    margin-bottom: 5px;
+}
+
+h2 {
+    font-size: 1.5rem;
+    color: #2b6cb0;
+    font-weight: 600;
+    margin-top: 20px;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #e2e8f0;
+    margin: 20px 0;
+}
+
+p, ul, ol {
+    font-size: 1rem;
+    margin-bottom: 15px;
+}
+
+ul, ol {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+a {
+    color: #3182ce;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: #2b6cb0;
+}
+
+
+img {
+    border-radius: 50%;
+    border: 3px solid #2b6cb0;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+img:hover{
+    transform:scale(2)  
+    border: 5px black solid;
+    cursor:grab;
+    box-shadow: 4px 4px 60px white;
+
+}
+
+address img {
+    border-radius: 0;
+    border: none;
+    box-shadow: none;
+    vertical-align: middle;
+    margin-right: 8px;
+    width: 16px;
+    height: 16px;
+}
+.subtitulo-profissional {
+    font-style: italic;
+    color: #4a5568;
+    font-size: 1.1rem;
+}
+
+.secao-contato {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+    font-style: normal;
+}
+
+.item-contato {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.95rem;
+    color: #4a5568;
+}
+
+.secao-contato img {
+    width: 18px !important;
+    height: 18px !important;
+    border-radius: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+    object-fit: contain;
+}
